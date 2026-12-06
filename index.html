@@ -14,8 +14,10 @@
 
 <header class="hero">
 <div>
-<h1>I build AI systems and show how well they work.</h1>
-<p>AI engineer focused on machine learning and software engineering. Below are my projects, with interface screenshots, results, and code.</p>
+<h1 class="typed" data-text="I build AI and design how it looks and feel.">
+  I build AI and design how it looks and feel.
+</h1>
+<p>AI engineer AI Engineer focused on building usable, interactive AI tools. Below are my projects, with interface screenshots, and results, and code.</p>
 
 <!--
 <a class="btn main" href="cv.pdf">Download CV</a>
@@ -23,12 +25,12 @@
 <a class="btn" href="#projects">See projects</a>
 
 </div>
-<img
-  class="website-img"
-  src="images/bg.gif"
-  alt="Comparison of ERM and Debiased detector outputs"
-  onerror="const box = this.closest('.result-box'); if (box) box.style.display='none'; else this.style.display='none';"
->
+<div class="website-img" data-hero-cycle>
+  <img src="images/ai-interface.webp" alt="Comparison of ERM and Debiased detector outputs">
+  <!-- <img src="images/bg.gif" alt="Second hero image">
+  <img src="images/ai-interface.gif" alt="Third hero image">
+-->
+</div>
 </header>
 
 <section id="projects">
@@ -37,8 +39,8 @@
 <div class="filters" role="group" aria-label="Filter projects by category">
   <button type="button" class="filter-btn active" data-filter="all">All</button>
   <button type="button" class="filter-btn" data-filter="ai">AI Projects</button>
-  <!-- button type="button" class="filter-btn" data-filter="frontend">Frontend Projects</button>
-  <button type="button" class="filter-btn" data-filter="hobby">Hobby</button>
+  <button type="button" class="filter-btn" data-filter="VR">VR</button>
+  <!--<button type="button" class="filter-btn" data-filter="hobby">Hobby</button>
 -->
 </div>
 
@@ -54,7 +56,7 @@
 
     <div class="proj-info">
       <h3>Overcoming Spurious Correlation for Reliable AIGC Detection</h3>
-      <p>Master’s Graduation Project: Computer vision detector for AI-generated content built to mitigate spurious correlations in real-world datasets, trained on NVIDIA GPU via Lambda Cloud at 122× lower computational cost than full retraining.</p>
+      <p><strong>Master’s Graduation Project:</strong> Computer vision detector for AI-generated content built to mitigate spurious correlations in real-world datasets, trained on NVIDIA GPU via Lambda Cloud at 122× lower computational cost than full retraining.</p>
       <div class="tags"><span>Computer Vision</span><span>Lambda Cloud</span><span>NVIDIA GPU</span></div>
       <a href="https://huggingface.co/spaces/ghaida-i/AIGC-detector-demo" target="_blank" rel="noopener noreferrer">Live demo</a> 
       <span style="color: #64748b; font-size: 0.95em;"> — Try the interactive demo</span>
@@ -83,6 +85,7 @@
     </div>
 
     <!-- Row 3: Out-of-Distribution Comparison -->
+    <!--
     <div class="proj-row">
       <div class="proj-media">
         <div class="result-box">
@@ -92,6 +95,7 @@
         </div>
       </div>
     </div>
+  -->
 
     <!-- Row 4: Additional Experiment + Evaluation Table -->
     <div class="proj-row">
@@ -115,22 +119,20 @@
 </article>
 <!-- end of first project (aigc detector) -->
 
-<!-- second project () -->
+<!-- second project (AraTalkeMove) -->
 <article class="proj" data-category="ai">
   <!-- Main row (always visible) -->
   <div class="proj-row">
     <div class="proj-media">
       <div class="result-box result-box--empty">
-        <img src="images/aigc-demo.png" alt="Overcoming Spurious Correlation for Reliable AIGC Detection" onerror="this.closest('.result-box').style.display='none'">
+        <img src="images/g6.png" alt="Overcoming Spurious Correlation for Reliable AIGC Detection" onerror="this.closest('.result-box').style.display='none'">
       </div>
     </div>
 
     <div class="proj-info">
-      <h3>Overcoming Spurious Correlation for Reliable AIGC Detection</h3>
-      <p>Master’s Graduation Project: Computer vision detector for AI-generated content built to mitigate spurious correlations in real-world datasets, trained on NVIDIA GPU via Lambda Cloud at 122× lower computational cost than full retraining.</p>
-      <div class="tags"><span>Computer Vision</span><span>Lambda Cloud</span><span>NVIDIA GPU</span></div>
-      <a href="https://huggingface.co/spaces/ghaida-i/AIGC-detector-demo" target="_blank" rel="noopener noreferrer">Live demo</a> 
-      <span style="color: #64748b; font-size: 0.95em;"> — Try the interactive demo</span>
+      <h3>AraTalkMoves: Arabic Classroom Analyzer</h3>
+      <p> Research project: with a team of 5. We built a dataset of 3,619 verified Arabic classroom utterances annotated with talk moves, and an analysis framework for how teachers and students interact. Our paper presents it as the first publicly available Arabic dataset of its kind.</p>
+      <div class="tags"><span>Arabic NLP</span><span> zero-shot classifier</span><span> Fine-tuning</span></div>
       <div class="more-toggle">
         <button type="button" class="more-btn" aria-expanded="false">More details &amp; research output</button>
       </div>
@@ -143,19 +145,106 @@
     <div class="proj-row">
       <div class="proj-media">
         <div class="result-box">
-          <img src="images/aigc-Problem.png" alt="Training and test evaluation results" onerror="this.closest('.result-box').style.display='none'">
+          <img src="images/g1.png" alt="Training and test evaluation results" onerror="this.closest('.result-box').style.display='none'">
         </div>
       </div>
       <div class="proj-info more-body">
         <h4>The Problem</h4>
-        <p>Standard AI-generated content detectors often latch onto spurious correlations such as background, compression patterns, or dataset shortcuts rather than genuine synthesis artifacts, causing sharp performance drops on out-of-distribution (OOD) real-world images.</p>
+        <p>Classroom dialogue shapes interaction and student reasoning, yet computational resources for analyzing instructional discourse in Arabic are severely limited.</p>
+        <h4>Approach</h4>
+        <ul>
+          <li><strong>Dataset:</strong> 3,619 Arabic utterances, translated with NLLB and verified by automatic checks and manual review (team effort).</li>
+          <li><strong>Framework:</strong> zero-shot talk-move classification (mDeBERTa-v3), sentiment analysis (XLM-RoBERTa), and supervised student reasoning classification with AraBERT and AraELECTRA.</li>
+        </ul>
+        <h4>Examples </h4>
+        <p>Sample turns for talk moves: an explanatory question.</p>
+      
+      
+      </div>
+    </div>
+    <!-- Row 3: Out-of-Distribution Comparison -->
+    <!--
+    <div class="proj-row">
+      <div class="proj-media">
+        <div class="result-box">
+          <div class="bar">Out-of-Distribution Comparison</div>
+          <img src="images/g1.png" alt="Out-of-distribution comparison results" onerror="this.closest('.result-box').style.display='none'">
+          <p class="caption">Worst-group OOD accuracy (+44%), log-loss (−82.3%), and F1 (+23.1%) comparison.</p>
+        </div>
+      </div>
+    </div>
+  -->
+        
 
-        <h4>Approach &amp; Efficiency</h4>
-        <p> A debiased computer vision detector trained on NVIDIA GPUs via Lambda Cloud using a data-driven spurious correlation mitigation method (no human annotation), and <strong>122× lower computational cost</strong> than full retraining.</p>
+    <!-- Row 4: Results -->
+    <div class="proj-row">
+      <div class="proj-media">
+        <div class="result-box">
+          <img src="images/g7.png" alt="Teacher and student share of talk across time segments" onerror="this.closest('.result-box').style.display='none'">
+        </div>
+      </div>
+      <div class="proj-info more-body">
+        <h4>Evaluation Metrics</h4>
+        <table>
+          <tr><th>Metric</th><th>Result</th></tr>
+          <tr><td>Verified dataset</td><td>3,619 utterances</td></tr>
+          <tr><td>AraELECTRA accuracy (4 reasoning levels)</td><td>64.7%</td></tr>
+          <tr><td>AraBERT accuracy</td><td>59.7%</td></tr>
+          <tr><td>Zero-shot talk moves (mean confidence)</td><td>0.47</td></tr>
+        </table>
+        <p class="caption">Zero-shot row shows confidence scores, not accuracy. Low-confidence cases were mostly short, context-dependent turns.</p>
+      </div>
+    </div>
+  </div>
+</article>
+<!-- end of second project (AraTalkeMove) -->
+
+
+<!-- third project (fourth dimention) -->
+<article class="proj" data-category="VR">
+  <!-- Main row (always visible) -->
+  <div class="proj-row">
+    <div class="proj-media">
+      <div class="result-box result-box--empty">
+        <img src="images/fd.avif" alt="Training and test evaluation results" style="display: block; margin: 0 auto; max-width: 380px; width: 100%; height: auto; background-color: #fafafa; padding: 8px; border-radius: 8px;" onerror="this.closest('.result-box').style.display='none'">
+      </div>
+    </div>
+
+    <div class="proj-info">
+      <h3>Fourth Dimension: Arabic VR Puzzle Game</h3>
+      <p><strong>Bachelor's graduation project :</strong> An Arabic VR adventure puzzle game built in Unreal Engine 4 to exercise players' cognitive skills, with violence-free content. My part: the environments for 2 levels and the interactive menus.</p>
+      <div class="tags"><span>Unreal Engine 4</span><span>VR</span><span>3D environments</span></div>
+      <div class="more-toggle">
+        <button type="button" class="more-btn" aria-expanded="false">More details &amp; research output</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Extra paired rows (revealed together on click) -->
+  <div class="proj-more-rows">
+    <!-- Row 2: Training & Test -->
+    <div class="proj-row">
+      <div class="proj-media">
+        <div class="result-box">
+          <img src="images/artic.jpg" alt="Training and test evaluation results" onerror="this.closest('.result-box').style.display='none'">
+        </div>
+      </div>
+      <div class="proj-info more-body">
+        <h4>The Game</h4>
+        <p>The player is Sama, who moves through levels based on real, rare locations. We planned the story, characters, and locations, and designed every level from scratch.</p>
+
+        <h4>The Levels</h4>
+        <ul>
+          <li><strong>1-escape room:</strong> solve puzzles and follow hints to find the key.</li>
+          <li><strong>2-Arctic:</strong> survive the cold and finish tasks before time runs out.</li>
+          <li><strong>3-Maya pyramid:</strong> answer three questions to get past the guard and reach her brother.</li>
+        </ul>
+
       </div>
     </div>
 
     <!-- Row 3: Out-of-Distribution Comparison -->
+    <!--
     <div class="proj-row">
       <div class="proj-media">
         <div class="result-box">
@@ -165,28 +254,25 @@
         </div>
       </div>
     </div>
+  -->
 
     <!-- Row 4: Additional Experiment + Evaluation Table -->
     <div class="proj-row">
       <div class="proj-media">
-        <div class="result-box">
-          <img src="images/aigc-Evaluation.png" alt="Additional experiment result" onerror="this.closest('.result-box').style.display='none'">
+        <div class="result-box char-pair">
+          <img src="images/fd-sama.avif" alt="Sama character model" onerror="this.style.display='none'">
+          <img src="images/fd-sarry.avif" alt="Sarry character model" onerror="this.style.display='none'">
+          <img src="images/fd-gard.avif" alt="maya gard character model" onerror="this.style.display='none'">
         </div>
       </div>
       <div class="proj-info more-body">
-        <h4>Evaluation Metrics</h4>
-        <table>
-          <tr><th>Metric</th><th>Result</th></tr>
-          <tr><td>Worst-group accuracy (OOD)</td><td>+44% improvement</td></tr>
-          <tr><td>Log-loss</td><td>−82.3% reduction</td></tr>
-          <tr><td>F1 score</td><td>+23.1% improvement</td></tr>
-          <tr><td>Compute efficiency</td><td>122× lower cost</td></tr>
-        </table>
+        <h4>Characters</h4>
+        <p>Sama (the player), her brother Sarry, a Maya guard, and the time machine "Alpha".</p>
       </div>
     </div>
   </div>
 </article>
-<!-- end of second project () -->
+<!-- end of third project (fourth dimention) -->
 
 
 
@@ -200,7 +286,7 @@
 <div class="skills">
 <div><h3>Languages</h3><p>Python, SQL</p></div>
 <div><h3>AI and data</h3><p>PyTorch, scikit-learn, pandas</p></div>
-<div><h3>Tools</h3><p>Git</p></div>
+<div><h3>Tools & platforms</h3><p>Git, Github,  Hugging Face, Google Colab, Lambda cloud, Kaggle,</p></div>
 </div>
 </section>
 </div>
@@ -248,5 +334,140 @@ document.querySelectorAll(".result-box img").forEach((img) => {
   }
 });
 </script>
+
+<!-- movint text once -->
+<!--
+<script>
+(function () {
+  const el = document.querySelector(".typed");
+  if (!el) return;
+  const full = el.dataset.text;
+  // Respect people who turn off animation: keep the plain text
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  el.setAttribute("aria-label", full);
+  el.innerHTML =
+    '<span class="ghost" aria-hidden="true"></span>' +
+    '<span class="live" aria-hidden="true"><span class="out"></span><span class="cursor">_</span></span>';
+  el.querySelector(".ghost").textContent = full;
+  const out = el.querySelector(".out");
+
+  let i = 0;
+  (function type() {
+    out.textContent = full.slice(0, ++i);
+    if (i < full.length) setTimeout(type, 75);   // 75 = typing speed in milliseconds
+  })();
+})();
+</script>
+-->
+
+
+<!-- moving text & hero image cycler -->
+<script>
+(function () {
+  const heroBox = document.querySelector("[data-hero-cycle]");
+  if (heroBox) {
+    let heroIdx = 0;
+
+    function getValidImgs() {
+      return Array.from(heroBox.querySelectorAll("img")).filter(
+        (img) => img.isConnected && !(img.complete && img.naturalWidth === 0)
+      );
+    }
+
+    heroBox.querySelectorAll("img").forEach((img) => {
+      img.addEventListener("error", () => {
+        img.remove();
+        const remaining = getValidImgs();
+        if (remaining.length > 0) {
+          heroIdx = heroIdx % remaining.length;
+          remaining.forEach((el, idx) => el.classList.toggle("is-active", idx === heroIdx));
+        }
+      });
+    });
+
+    const initialImgs = getValidImgs();
+    if (initialImgs.length > 0) {
+      initialImgs[0].classList.add("is-active");
+    }
+
+    if (initialImgs.length > 1) {
+      setInterval(() => {
+        const validImgs = getValidImgs();
+        if (validImgs.length <= 1) return;
+
+        heroIdx = heroIdx % validImgs.length;
+        const prevImg = validImgs[heroIdx];
+        heroIdx = (heroIdx + 1) % validImgs.length;
+        const nextImg = validImgs[heroIdx];
+
+        validImgs.forEach((img) => img.classList.remove("is-leaving"));
+
+        if (prevImg && prevImg !== nextImg) {
+          prevImg.classList.remove("is-active");
+          prevImg.classList.add("is-leaving");
+          setTimeout(() => prevImg.classList.remove("is-leaving"), 600);
+        }
+
+        if (nextImg) {
+          nextImg.classList.remove("is-leaving");
+          nextImg.classList.add("is-active");
+        }
+      }, 4000);
+    }
+  }
+
+  const el = document.querySelector(".typed");
+  if (!el) return;
+  const full = (el.dataset.text || el.textContent).trim();
+  if (!full) return;
+
+  // Respect people who turn off animation: keep the plain text
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+  el.setAttribute("aria-label", full);
+  el.innerHTML =
+    '<span class="ghost" aria-hidden="true"></span>' +
+    '<span class="live" aria-hidden="true"><span class="out"></span><span class="cursor">_</span></span>';
+  el.querySelector(".ghost").textContent = full;
+  const out = el.querySelector(".out");
+
+  const typeSpeed = 60;       // ms per character when typing
+  const deleteSpeed = 35;     // ms per character when erasing
+  const pauseAtEnd = 4000;    // ms to wait after finishing the sentence
+  const pauseAtStart = 500;   // ms to wait before typing again
+
+  let i = 0;
+  let deleting = false;
+
+  function step() {
+    if (!deleting) {
+      i++;
+      out.textContent = full.slice(0, i);
+      if (i < full.length) {
+        setTimeout(step, typeSpeed);
+      } else {
+        setTimeout(() => {
+          deleting = true;
+          step();
+        }, pauseAtEnd);
+      }
+    } else {
+      i--;
+      out.textContent = full.slice(0, i);
+      if (i > 0) {
+        setTimeout(step, deleteSpeed);
+      } else {
+        deleting = false;
+        setTimeout(step, pauseAtStart);
+      }
+    }
+  }
+
+  step();
+})();
+</script>
+
+
 </body>
 </html>
