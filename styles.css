@@ -158,11 +158,13 @@ footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--mute)}
 }
 
 .typed .cursor {
+  position: relative;
+  top: -0.08em;
   display: inline-block;
   line-height: 1;
-  vertical-align: baseline;
   animation: blink 1s steps(1) infinite;
 }
+
 @media (max-width: 760px) {
   .hero,
   .proj-row {
@@ -170,11 +172,18 @@ footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--mute)}
   }
 
   .hero h1 {
-    margin-bottom: 12px;
+    line-height: 1.05;
+    margin-bottom: 14px;
   }
 }
 
 @keyframes blink { 50% { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
 
 @media (max-width:760px){.hero,.proj-row{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
