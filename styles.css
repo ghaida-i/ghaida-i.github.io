@@ -27,7 +27,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0
 nav b{font-family:"Bricolage Grotesque",sans-serif;font-size:20px}
 nav div a{margin-left:20px;color:var(--ink);text-decoration:none}
 nav div a:hover{color:var(--accent)}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:150px 0 110px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:56px 0 72px}
 .hero h1{font-size:clamp(40px,6vw,68px);font-weight:600;letter-spacing:-.02em}
 .hero p{color:var(--mute);max-width:46ch;margin:20px 0 28px}
 .btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:500;text-decoration:none;margin-right:10px;border:2px solid var(--accent)}
