@@ -140,10 +140,40 @@ footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--mute)}
   border-radius: 6px;
 }
 
-.typed { position: relative; }
-.typed .ghost { visibility: hidden; }      /* keeps the space, so the page doesn't jump */
-.typed .live { position: absolute; inset: 0; }
-.typed .cursor { animation: blink 1s steps(1) infinite; }
+.typed {
+  position: relative;
+  overflow-wrap: break-word;
+}
+
+.typed .ghost {
+  visibility: hidden;
+  display: block;
+}
+
+.typed .live {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.typed .cursor {
+  display: inline-block;
+  line-height: 1;
+  vertical-align: baseline;
+  animation: blink 1s steps(1) infinite;
+}
+@media (max-width: 760px) {
+  .hero,
+  .proj-row {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    margin-bottom: 12px;
+  }
+}
+
 @keyframes blink { 50% { opacity: 0; } }
 
 @media (max-width:760px){.hero,.proj-row{grid-template-columns:1fr}}
