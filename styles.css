@@ -27,7 +27,7 @@ nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0
 nav b{font-family:"Bricolage Grotesque",sans-serif;font-size:20px}
 nav div a{margin-left:20px;color:var(--ink);text-decoration:none}
 nav div a:hover{color:var(--accent)}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:56px 0 72px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:150px 0 110px}
 .hero h1{font-size:clamp(40px,6vw,68px);font-weight:600;letter-spacing:-.02em}
 .hero p{color:var(--mute);max-width:46ch;margin:20px 0 28px}
 .btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:500;text-decoration:none;margin-right:10px;border:2px solid var(--accent)}
@@ -158,13 +158,11 @@ footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--mute)}
 }
 
 .typed .cursor {
-  position: relative;
-  top: -0.08em;
   display: inline-block;
   line-height: 1;
+  vertical-align: baseline;
   animation: blink 1s steps(1) infinite;
 }
-
 @media (max-width: 760px) {
   .hero,
   .proj-row {
@@ -172,23 +170,11 @@ footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--mute)}
   }
 
   .hero h1 {
-    font-size: clamp(32px, 8vw, 44px);
-    line-height: 1.08;
-    margin-bottom: 32px;
-  }
-
-  .hero p {
-    margin-top: 0;
+    margin-bottom: 12px;
   }
 }
 
 @keyframes blink { 50% { opacity: 0; } }
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-}
 
 @media (max-width:760px){.hero,.proj-row{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
