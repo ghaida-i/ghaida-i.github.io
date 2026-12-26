@@ -45,8 +45,8 @@
 -->
 </div>
 
-<!-- first project (aigc detector) -->
-<article class="proj" id="aigc-detection" data-category="ai">
+<!-- project 1 (aigc detector) -->
+<article class="proj" data-category="ai">
   <!-- Main row (always visible) -->
   <div class="proj-row">
     <div class="proj-media">
@@ -109,16 +109,80 @@
         <h4>Evaluation Metrics</h4>
         <table>
           <tr><th>Metric</th><th>Result</th></tr>
-          <tr><td>Worst-group accuracy (OOD)</td><td>+44% improvement</td></tr>
+          <tr><td>Worst-group accuracy (OOD)</td><td>5% → 49% (+44 points)</td></tr>
           <tr><td>Log-loss</td><td>−82.3% reduction</td></tr>
-          <tr><td>F1 score</td><td>+23.1% improvement</td></tr>
+          <tr><td>F1 score</td><td>0.53 → 0.65 (+23.1%)</td></tr>
           <tr><td>Compute efficiency</td><td>122× lower cost</td></tr>
         </table>
       </div>
     </div>
   </div>
 </article>
-<!-- end of first project (aigc detector) -->
+<!-- end of project 1 (aigc detector) -->
+
+
+<!-- project 2(plan tracker) -->
+<article class="proj" data-category="data">
+  <!-- Main row (always visible) -->
+  <div class="proj-row">
+    <div class="proj-media">
+      <div class="result-box result-box--empty">
+        <img src="images/project-plan-traker-overview.png" alt="Project Plan Tracker overview with KPIs and top priorities" onerror="this.closest('.result-box').style.display='none'">
+      </div>
+    </div>
+
+    <div class="proj-info">
+      <h3>Project Plan Tracker</h3>
+      <p><strong>Personal Project:</strong> An interactive dashboard that turns an Excel project plan into clear KPIs, flags delays and budget issues, and suggests what to act on first.</p>
+      <div class="tags"><span>Python</span><span>pandas</span><span>Plotly</span><span>Gradio</span></div>
+      <a href="https://ghaida-i-plan-tracker.hf.space/" target="_blank" rel="noopener noreferrer">Live demo</a>
+      <span style="color: #64748b; font-size: 0.95em;"> — Upload a plan or try the sample</span>
+      <div class="more-toggle">
+        <button type="button" class="more-btn" aria-expanded="false">More details &amp; features</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Extra rows (revealed on click) -->
+  <div class="proj-more-rows">
+    <!-- Row 2: Problem + Approach -->
+    <div class="proj-row">
+      <div class="proj-media">
+        <div class="result-box">
+          <img src="images/project-plan-traker-chart.png" alt="Charts of task status by project and planned vs spent budget" onerror="this.closest('.result-box').style.display='none'">
+        </div>
+      </div>
+      <div class="proj-info more-body">
+        <h4>The Problem</h4>
+        <p>Project plans often sit in spreadsheets, where overdue tasks, overspending and missing owners are easy to miss.</p>
+
+        <h4>Approach</h4>
+        <p>The app reads an .xlsx plan, compares each task's progress with its schedule and budget, assigns a status and priority, and suggests an action.</p>
+      </div>
+    </div>
+
+    <!-- Row 3: Key Features -->
+    <div class="proj-row">
+      <div class="proj-media">
+        <div class="result-box">
+          <img src="images/project-plan-traker-tasks.png" alt="Task table with priority, status and suggested action" onerror="this.closest('.result-box').style.display='none'">
+        </div>
+      </div>
+      <div class="proj-info more-body">
+        <h4>Key Features</h4>
+        <table>
+          <tr><th>Feature</th><th>What it shows</th></tr>
+          <tr><td>Status tracking</td><td>Completed, on track, at risk, delayed</td></tr>
+          <tr><td>Budget</td><td>Planned vs spent by project</td></tr>
+          <tr><td>Priorities</td><td>High, medium, low</td></tr>
+          <tr><td>Suggested actions</td><td>Escalate, review spending, assign an owner</td></tr>
+        </table>
+        <p><em>Shown with sample data.</em></p>
+      </div>
+    </div>
+  </div>
+</article>
+<!-- end of project 2 (plan tracker) -->
 
 <!-- second project (AraTalkeMove) -->
 <article class="proj" id="AraTalkeMove" data-category="ai">
